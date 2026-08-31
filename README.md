@@ -16,9 +16,9 @@ const cache = new LRUCache(2);
 
 cache.put(1, 'a');        // cache: {1=a}
 cache.put(2, 'b');        // cache: {1=a, 2=b}
-cache.get(1);              // 'a' -> 1 becomes most recently used; cache: {2=b, 1=a}
+cache.get(1);             // 'a' -> 1 becomes most recently used; cache: {2=b, 1=a}
 cache.put(3, 'c');        // capacity exceeded -> evicts 2 (least recently used); cache: {1=a, 3=c}
-cache.get(2);               // -1 (evicted)
+cache.get(2);             // -1 (evicted)
 ```
 
 ---
